@@ -1,0 +1,12 @@
+### book order
+
+POST http://localhost:8080/order/book
+Content-Type: application/json
+
+{
+  "item": "banana",
+  "count": 2
+}
+
+### OTHER REQUEST
+
